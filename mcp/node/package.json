@@ -1,0 +1,10 @@
+{
+  "name": "xarr-mcp-node-runtime",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Local Node.js runtime dependencies for *arr MCP servers",
+  "dependencies": {
+    "@dinglebear/yarr": "^2.2.2",
+    "mcp-arr-server": "^1.9.0"
+  }
+}

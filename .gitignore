@@ -1,0 +1,6 @@
+# Local secrets and Nix / MCP runtime state
+.env
+.direnv/
+.mcp/
+.pi/
+mcp/node/node_modules/

@@ -1,0 +1,24 @@
+{
+  "mcpServers": {
+    "mcp-arr": {
+      "command": "/home/klchen/xarr-auto-import/scripts/mcp/mcp-arr.sh",
+      "args": []
+    },
+    "yarr": {
+      "command": "/home/klchen/xarr-auto-import/scripts/mcp/yarr.sh",
+      "args": []
+    },
+    "knuckles-arr-mcp": {
+      "command": "/home/klchen/xarr-auto-import/scripts/mcp/knuckles-arr-mcp.sh",
+      "args": []
+    },
+    "sandraschi-arr-mcp": {
+      "command": "/home/klchen/xarr-auto-import/scripts/mcp/sandraschi-arr-mcp.sh",
+      "args": []
+    },
+    "jellyfin-mcp": {
+      "command": "/home/klchen/xarr-auto-import/scripts/mcp/jellyfin-mcp.sh",
+      "args": []
+    }
+  }
+}
